@@ -23,7 +23,7 @@ const Chatbot = () => {
       <Card.Header className="chatbot-header bg-primary text-white py-3 d-flex justify-content-between align-items-center">
         <div>
           <h5 className="mb-0">AI Assistant</h5>
-          <small>Powered by Gemini 2.5 Flash</small>
+          <small>Powered by amoha</small>
         </div>
         <button 
           className="btn btn-sm btn-outline-light"
